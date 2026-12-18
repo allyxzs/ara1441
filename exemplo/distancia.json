@@ -1,0 +1,5 @@
+{
+  "method": "cepheid",
+  "period_days": 30,
+  "apparent_mag": 24
+}
