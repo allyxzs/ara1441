@@ -1,0 +1,5 @@
+#!/bin/sh
+# ARA 1441 Cosmic Distance Ladder — TypeScript with erasable types on Node 22+.
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+exec node "$DIR/src/main.ts" "$@"
